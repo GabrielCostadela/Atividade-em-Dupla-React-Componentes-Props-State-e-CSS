@@ -1,0 +1,22 @@
+.botao-acao {
+  background: #0b3b8c;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.85rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.botao-acao:hover {
+  background: #0a3175;
+  transform: translateY(-2px);
+}
+
+.botao-acao:active {
+  transform: translateY(0);
+}

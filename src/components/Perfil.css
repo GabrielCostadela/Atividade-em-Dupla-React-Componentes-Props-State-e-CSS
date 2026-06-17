@@ -1,0 +1,33 @@
+.perfil-card {
+  width: min(560px, 100%);
+  background: #ffffff;
+  border: 2px solid #0f172a;
+  border-radius: 14px;
+  padding: 1.4rem;
+  text-align: left;
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.12);
+}
+
+.perfil-card h2 {
+  margin: 0 0 1rem;
+  color: #0f172a;
+}
+
+.perfil-card p {
+  margin: 0.5rem 0;
+  color: #1e293b;
+}
+
+.perfil-card .label {
+  font-weight: 700;
+  color: #0b3b8c;
+}
+
+.perfil-card .status {
+  margin-top: 0.9rem;
+  padding: 0.7rem;
+  border-left: 6px solid #0b3b8c;
+  background: #eff6ff;
+  border-radius: 8px;
+  font-weight: 600;
+}

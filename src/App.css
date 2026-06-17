@@ -1,0 +1,36 @@
+.app {
+  width: min(700px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 1.8rem;
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
+}
+
+.app h1 {
+  margin: 0;
+  color: #0f172a;
+  text-align: center;
+}
+
+.mensagem {
+  margin: 0;
+  color: #1e293b;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.rodape {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #cbd5e1;
+  color: #475569;
+  font-size: 0.9rem;
+  text-align: center;
+}
